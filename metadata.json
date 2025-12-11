@@ -1,0 +1,9 @@
+{
+  "name": "Copy of SOW - Service on Web",
+  "description": "A dynamic service marketplace app connecting users with service providers. Features role-based auth, admin dashboard, and AI-powered job creation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
